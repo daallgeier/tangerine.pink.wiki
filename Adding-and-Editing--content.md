@@ -22,5 +22,5 @@ published: true
 # Highlighting Articles
 It is important that there are all 3 highlighted articles being used. 
 
-Go to the respective sections page.tsx file under `/app/*/page.tsx:25` and add the slug of the highlighted articles in the `const featured` and `const top2/3`.  Do not add .mdx.
+Go to the respective sections `page.tsx` file under `/app/*/page.tsx:25` and add the slug of the highlighted articles in the `const featured` and `const top2/3`.  Do not add `.mdx`.
 
