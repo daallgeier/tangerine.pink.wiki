@@ -1,6 +1,6 @@
 This pages blog posts and project files lie under `/content`. Each section has its own subsection (ie. `/content/blog`). 
 
-Each file is run under `*# # .mdx` file
+Each file is run under `*.mdx` file
 
 # New Article Template 
 
